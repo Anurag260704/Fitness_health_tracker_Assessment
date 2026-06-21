@@ -1,0 +1,17 @@
+{
+  "name": "calorie-tracker-macro-dashboard",
+  "version": "1.0.0",
+  "description": "A health-tracking prototype serving as a daily food journal with real-time nutritional intake calculation and calorie budget management.",
+  "main": "server/src/server.js",
+  "scripts": {
+    "start": "node server/src/server.js",
+    "dev": "node --watch server/src/server.js"
+  },
+  "keywords": ["calorie", "tracker", "macro", "nutrition", "health"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "uuid": "^10.0.0"
+  }
+}
